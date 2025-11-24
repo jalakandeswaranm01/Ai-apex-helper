@@ -1,0 +1,7 @@
+{
+  "name": "Apex AI Helper",
+  "description": "A voice-powered AI assistant for Salesforce developers to generate Apex, SOQL, and Test Classes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
